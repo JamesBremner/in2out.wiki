@@ -15,6 +15,6 @@ Building the in2out application from source code requires considerable experienc
  pack await
  ```
 
-5. Download the v1.78 boost libraries to folder `code/boost/boost1_78` from https://www.boost.org/users/history/version_1_78_0.html.  This build can be challenging if you are not familiar with it, so alternatively you can use the pre-built binaries in `code/in2out/bin/boost1_78builtbins.zip`. Unzip the contents of the zip into the code folder.  
+6. Download the v1.78 boost libraries to folder `code/boost/boost1_78` from https://www.boost.org/users/history/version_1_78_0.html.  This build can be challenging if you are not familiar with it, so alternatively you can use the pre-built binaries in `code/in2out/bin/boost1_78builtbins.zip`. Unzip the contents of the zip into the code folder.  
 
 1.  Run the makefile  `code/in2out/.vscode/makefile.mk`  If you are using VSCODE then this can be accomplished by pressing the F9 key.  If all goes well the executable will be in `code/in2out/bin`
