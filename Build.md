@@ -6,6 +6,8 @@ Building the in2out application from source code requires considerable experienc
 
 1.  Set your IDE to use the v11.2 g++ compiler installed in the previous step.  ( I recommend using VSCODE - there are several VSCODE project files that you can use in the repository.  In this case, you must add the compiler folder ( `..\msys64\mingw64\bin `) to your path )
 
+1.  Install git, if you do not aleady have it.  Instructions: https://www.techrepublic.com/article/how-to-install-github-desktop/#:~:text=That's%20right%2C%20even%20though%20GitHub,install%20Git%20(Figure%20B).
+
 1. Download the source code package manager from https://github.com/JamesBremner/codepackage/releases/latest.  Install in folder `code/ravencode` Open a command window in `code/ravencode`.  Run the following commands which download the socket wrappers and event manager.
 
 ```
@@ -13,6 +15,6 @@ Building the in2out application from source code requires considerable experienc
  pack await
  ```
 
-5. Download the v1.78 boost libraries to folder `code/boost/boost1_78` from https://www.boost.org/users/history/version_1_78_0.html.  This build can be challenging if you are unfamiliar with boost.  Let me know if you are stuck on this and I will provide the required pre-built binaries.
+5. Download the v1.78 boost libraries to folder `code/boost/boost1_78` from https://www.boost.org/users/history/version_1_78_0.html.  This build can be challenging if you are not familiar with it, so alternatively you can use the pre-built binaries in `code/in2out/bin/boost1_78builtbins.zip`. Unzip the contents of the zip into the code folder.  
 
 1.  Run the makefile  `code/in2out/.vscode/makefile.mk`  If you are using VSCODE then this can be accomplished by pressing the F9 key.  If all goes well the executable will be in `code/in2out/bin`
