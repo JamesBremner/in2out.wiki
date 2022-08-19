@@ -13,6 +13,7 @@ Building the in2out application from source code requires considerable experienc
 ```
  pack windex
  pack await
+ pack sqlite
  ```
 
 6. Download the v1.78 boost libraries to folder `code/boost/boost1_78` from https://www.boost.org/users/history/version_1_78_0.html.  This build can be challenging if you are not familiar with it, so alternatively you can use the pre-built binaries in `code/in2out/bin/boost1_78builtbins.zip`. Unzip the contents of the zip into the code folder.  
