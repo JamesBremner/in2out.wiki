@@ -13,7 +13,7 @@ Building the in2out application from source code requires considerable experienc
 ```
  pack windex
  pack await
- pack sqlite
+ pack raven-set
  ```
 
 6.  Run the makefile  `code/in2out/.vscode/makefile.mk`  If you are using VSCODE then this can be accomplished by pressing the F9 key.  If all goes well the executable will be in `code/in2out/bin`
