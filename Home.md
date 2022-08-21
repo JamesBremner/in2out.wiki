@@ -1,1 +1,1 @@
-Welcome to the in2out wiki!
+* [Build Instructions](https://github.com/JamesBremner/in2out/wiki/Build)
