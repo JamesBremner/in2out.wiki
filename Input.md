@@ -7,9 +7,13 @@ A line is a sequence of ascii characters terminated with '\n' character
 ## PACKAGE
  A package is a sequence of lines of unknown number.
 
-## HEADERS
+## HEADER 1
 
- The first line of a package does NOT contain an initial valid datestamp.  The 2nd line contains a 2nd header, starting with "mm/".
+ The first line of a package does NOT contain an initial valid datestamp.
+
+## HEADER 2
+
+ The 2nd header starts with "mm/".
 
 ## DATA
  Every line except the first in a package contains an initial valid datestamp e.g. 07/04/2016
