@@ -1,19 +1,19 @@
-Building the in2out application from source code requires considerable experience with installing and running windows tool chains. Here are the high level steps:
+# WEB
 
-1.  Clone this github repository. Place clone in a folder, which for these instructions, I will assume is called `code/in2out` ( If you follow this and the remaining instructions exactly you will not need to edit the makefile )
+1.  Point your browser to the in2ourt repository https://github.com/JamesBremner/in2out
 
-1.  Download and install the v11.2 of the g++ 64 bit compiler from http://www.msys2.org/ Follow installation instructions on that page. Note that you will have to stop and restart the MSYS2 command line tool several times. To do this, close the window and then run C:\msys64\msys2_shell. When pacman ( packet manager ) reports "there is nothing to do" run it once more with the command `pacman -S mingw-w64-x86_64-toolchain`
+1. Run the `in2out build` workflow.  Here are the instructions for doing this https://docs.github.com/en/actions/managing-workflow-runs/manually-running-a-workflow
 
-1.  Set your IDE to use the v11.2 g++ compiler installed in the previous step.  ( I recommend using VSCODE - there are several VSCODE project files that you can use in the repository.  In this case, you must add the compiler folder ( `..\msys64\mingw64\bin `) to your path )
+1. When the build completes successfully, indicated by a green arrow beside the run log, click on the run log and download the artifact `in2out_exec`
 
-1.  Install git, if you do not aleady have it.  Instructions: https://www.techrepublic.com/article/how-to-install-github-desktop/#:~:text=That's%20right%2C%20even%20though%20GitHub,install%20Git%20(Figure%20B).
+1. Unzip the executable.
 
-1. Download the source code package manager from https://github.com/JamesBremner/codepackage/releases/latest.  Install in folder `code/ravencode` Open a command window in `code/ravencode`.  Run the following commands which download the socket wrappers and event manager.
+# DESKTOP
 
-```
- pack windex
- pack await
- pack raven-set
- ```
+Building the in2out application from source code on your desktop requires considerable experience with installing and running windows tool chains. Here are the high level steps:
 
-6.  Run the makefile  `code/in2out/.vscode/makefile.mk`  If you are using VSCODE then this can be accomplished by pressing the F9 key.  If all goes well the executable will be in `code/in2out/bin`
+1.  Clone this github repository.
+
+1.  Download and install the v11.2 of the g++ 64 bit compiler from http://www.msys2.org/ Follow installation instructions on that page. Note that you will have to stop and restart the MSYS2 command line tool several times. To do this, close the window and then run C:\msys64\msys2_shell. When pacman ( packet manager ) reports "there is nothing to do" run it once more with the command `pacman -S mingw-w64-x86_64-toolchain`  Add the compiler folder ( `..\msys64\mingw64\bin `) to your path
+
+1.  Run the makefile.  Open a command prompt in the folder where you cloned the repository.  Type the command `make -f .vscode/makefile.mk in2out`  If all goes well the executable will be in folder `bin`
