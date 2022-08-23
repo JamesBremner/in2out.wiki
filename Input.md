@@ -18,8 +18,13 @@ A line is a sequence of ascii characters terminated with '\n' character
 ## DATA
  A data line contains an initial valid datestamp e.g. 07/04/2016  There can be any number of data lines in a package.
 
+## LASTDATA
+ The last data line in a package is followed by a non data line - a line without a valid datestamp. "mm/dd/yyy" is not a valid datestamp.
+
+## HEADER
+
+ A HEADER  does not contain a valid datestamp.  "mm/dd/yyy is not a valid datestamp.  A package may contain any number of HEADER  lines, grouped together  before the first data line.
+
 # PACKAGE HANDLING
 
- There is no way to distinguish the last line of a package. It is an ordinary data line .
-
-The program stores each line of input until the next line arrives.  If the new line is a data line, the previous line is output.  If the new lines is a HEADER 1, then the previous line ( i.e. the last line of the previous package ) is modified and output, followed by a new package termination line "package_end\n"  The HEADER X lines are handled as ordinary data lines.
+The program stores each line of input until the next line arrives.  If the previous line is a LAST DATA line,  it is modified and output, followed by a new package termination line "package_end\n".  If the previous line is an ordinary data line or a HEADER then it is output.
